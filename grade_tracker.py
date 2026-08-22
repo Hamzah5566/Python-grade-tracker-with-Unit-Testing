@@ -1,7 +1,4 @@
-import unittest
 import tkinter as tk
-import sys
-sys.path.append(r"C:\Users\hamza\OneDrive\Pictures\Assignments B2\APA block 2\test.py")
 from tkinter import ttk, filedialog
 import csv
 import threading  # Import threading module for multithreading
